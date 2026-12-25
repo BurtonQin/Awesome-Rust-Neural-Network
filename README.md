@@ -84,6 +84,7 @@ This repository aims to provide a comprehensive overview of the Rust neural netw
 - [adk-rust](https://github.com/zavora-ai/adk-rust), Production-ready AI agent development kit for Rust.
 - [rust-norion](https://github.com/yanghao1143/rust-norion), Rust Noiron/Norion self-evolving local LLM runtime engine for non-commercial research deployment.
 - [rust-norion](https://github.com/yanghao1143/rust-norion), Rust Noiron/Norion self-evolving local LLM runtime engine for non-commercial research deployment.
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench), Zero-dependency Rust neuro-symbolic safety constraint verifier (288.9 ns/op) with C-ABI FFI and Python/ROS 2 bindings for autonomous control loops.
 
 ## Research Papers
 
